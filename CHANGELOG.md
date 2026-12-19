@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+### Changed
+- CI tests Python 3.11–3.14 and lints with ruff (syntax errors and pyflakes); GitHub Actions are pinned to commit SHAs
+
+### Fixed
+- Unused `json` import in `planner.py` (found by ruff)
+
+### Added
+- `SECURITY.md`: report vulnerabilities privately through GitHub
+
 ## [1.1.0] — 2026-11-10
 ### Fixed
 - Forecasts were cut off: Claude Opus 4.7 hit the 1024-token limit before the Executive Summary (section 4 of 4) on the demo data. `max_tokens` is now 8000, and a report that does hit the limit says so
