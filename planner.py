@@ -7,7 +7,6 @@ __version__ = "1.1.0"
 import argparse
 import os
 import sys
-import json
 import requests
 import urllib3
 import anthropic
